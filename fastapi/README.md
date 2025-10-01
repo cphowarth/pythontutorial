@@ -1,0 +1,1 @@
+https://realpython.com/get-started-with-fastapi/#install-fastapi-the-right-way
